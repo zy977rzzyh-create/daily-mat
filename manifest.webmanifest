@@ -1,0 +1,15 @@
+{
+  "name": "Daily Mat",
+  "short_name": "Daily Mat",
+  "description": "A new yoga, pilates or dumbbell routine every day, with a voice coach and a summer turtle companion.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbeee6",
+  "theme_color": "#cc4520",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
